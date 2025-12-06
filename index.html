@@ -12,22 +12,20 @@
       box-sizing: border-box;
       font-family: 'Microsoft YaHei', Arial, sans-serif;
     }
-
     /* 可交互元素 hover 时切换为原版默认指针，提升操作辨识度 */
-    .add-cart-btn, .checkout-btn, .search-btn, .count-btn,
-    .nav-link, .footer-link, .service-link,
-    .category-item, .product-card, .payment-method, .user-info, .cart-icon, .cart-close {
+   .add-cart-btn,.checkout-btn,.search-btn,.count-btn,
+   .nav-link,.footer-link,.service-link,
+   .category-item,.product-card,.payment-method,.user-info,.cart-icon,.cart-close {
       cursor: url('https://cdn-icons-png.flaticon.com/16/10674/10674678.png'), auto;
     }
-    .add-cart-btn:hover, .checkout-btn:hover:not(:disabled), .search-btn:hover, .count-btn:hover:not(:disabled),
-    .nav-link:hover, .footer-link:hover, .service-link:hover,
-    .category-item:hover, .product-card:hover, .payment-method:hover, .user-info:hover, .cart-icon:hover, .cart-close:hover {
+   .add-cart-btn:hover,.checkout-btn:hover:not(:disabled),.search-btn:hover,.count-btn:hover:not(:disabled),
+   .nav-link:hover,.footer-link:hover,.service-link:hover,
+   .category-item:hover,.product-card:hover,.payment-method:hover,.user-info:hover,.cart-icon:hover,.cart-close:hover {
       cursor: default; /* hover时切换为原版默认指针 */
     }
-    .search-input {
+   .search-input {
       cursor: text; /* 输入框为文本指针 */
     }
-
     /* 全局浅粉蓝+粉紫配色 */
     :root {
       --main-color: #b3d9ff; /* 浅粉蓝主色 */
@@ -43,7 +41,6 @@
       --card-bg: #fff;
       --border-color: #e8f4ff;
     }
-
     body {
       background: var(--bg-color);
       background-image: radial-gradient(var(--pink-color) 5%, transparent 5%), radial-gradient(var(--purple-color) 5%, transparent 5%);
@@ -51,15 +48,14 @@
       background-position: 0 0, 20px 20px;
       opacity: 0.95;
     }
-
     /* 网站头部（导航+标题） */
-    .site-header {
+   .site-header {
       width: 100%;
       background: var(--card-bg);
       box-shadow: 0 2px 10px rgba(255, 204, 213, 0.3);
     }
     /* 导航栏样式 */
-    .nav-bar {
+   .nav-bar {
       width: 1200px;
       margin: 0 auto;
       display: flex;
@@ -67,7 +63,7 @@
       align-items: center;
       padding: 15px 0;
     }
-    .nav-logo {
+   .nav-logo {
       font-size: 24px;
       color: var(--dark-purple);
       font-weight: 700;
@@ -75,14 +71,14 @@
       text-shadow: 1px 1px 3px rgba(232, 207, 255, 0.5);
       letter-spacing: 2px;
     }
-    .nav-menu {
+   .nav-menu {
       display: flex;
       gap: 30px;
     }
-    .nav-item {
+   .nav-item {
       list-style: none;
     }
-    .nav-link {
+   .nav-link {
       text-decoration: none;
       color: var(--light-text);
       font-size: 14px;
@@ -90,17 +86,17 @@
       padding: 5px 10px;
       border-radius: 4px;
     }
-    .nav-link:hover {
+   .nav-link:hover {
       color: var(--dark-purple);
       background: rgba(232, 207, 255, 0.2);
     }
-    .nav-link.active {
+   .nav-link.active {
       color: var(--dark-purple);
       font-weight: 600;
       background: rgba(232, 207, 255, 0.3);
     }
     /* 搜索框样式 */
-    .search-box {
+   .search-box {
       display: flex;
       align-items: center;
       width: 300px;
@@ -111,7 +107,7 @@
       background: rgba(255, 255, 255, 0.8);
       box-shadow: 0 2px 5px rgba(232, 207, 255, 0.2);
     }
-    .search-input {
+   .search-input {
       flex: 1;
       border: none;
       outline: none;
@@ -119,7 +115,7 @@
       font-size: 14px;
       color: var(--text-color);
     }
-    .search-btn {
+   .search-btn {
       border: none;
       outline: none;
       background: transparent;
@@ -127,12 +123,11 @@
       font-size: 16px;
       transition: color 0.3s;
     }
-    .search-btn:hover {
+   .search-btn:hover {
       color: var(--dark-pink);
     }
-
     /* 网站标题样式（强化活力） */
-    .title-section {
+   .title-section {
       width: 100%;
       padding: 40px 0;
       background: linear-gradient(135deg, var(--main-color), var(--pink-color), var(--purple-color));
@@ -140,7 +135,7 @@
       position: relative;
       overflow: hidden;
     }
-    .title-section::before {
+   .title-section::before {
       content: '';
       position: absolute;
       top: 0;
@@ -153,14 +148,14 @@
       opacity: 0.1;
       z-index: 1;
     }
-    .site-title-wrap {
+   .site-title-wrap {
       width: 1200px;
       margin: 0 auto;
       text-align: center;
       position: relative;
       z-index: 2;
     }
-    .site-title {
+   .site-title {
       font-size: 42px;
       color: var(--text-color);
       margin: 0;
@@ -169,7 +164,7 @@
       text-shadow: 2px 2px 6px rgba(255, 255, 255, 0.8);
       animation: titleShake 3s infinite alternate;
     }
-    .site-subtitle {
+   .site-subtitle {
       font-size: 20px;
       color: var(--dark-purple);
       margin: 15px 0 0;
@@ -187,9 +182,8 @@
       0% { opacity: 0.8; color: var(--dark-purple); }
       100% { opacity: 1; color: var(--dark-pink); }
     }
-
     /* 购物车图标样式 */
-    .cart-icon {
+   .cart-icon {
       position: fixed;
       top: 20px;
       right: 80px;
@@ -198,11 +192,11 @@
       color: var(--dark-purple);
       transition: transform 0.3s;
     }
-    .cart-icon:hover {
+   .cart-icon:hover {
       transform: scale(1.1);
       color: var(--dark-pink);
     }
-    .cart-count {
+   .cart-count {
       position: absolute;
       top: -8px;
       right: -8px;
@@ -217,9 +211,8 @@
       font-weight: bold;
       box-shadow: 0 2px 5px rgba(230, 57, 70, 0.3);
     }
-
     /* 用户信息样式 */
-    .user-info {
+   .user-info {
       position: fixed;
       top: 20px;
       right: 20px;
@@ -232,10 +225,10 @@
       border-radius: 20px;
       transition: background 0.3s;
     }
-    .user-info:hover {
+   .user-info:hover {
       background: rgba(255, 204, 213, 0.2);
     }
-    .user-avatar {
+   .user-avatar {
       width: 30px;
       height: 30px;
       border-radius: 50%;
@@ -244,9 +237,8 @@
       border: 2px solid var(--purple-color);
       box-shadow: 0 2px 5px rgba(232, 207, 255, 0.3);
     }
-
     /* 购物车弹窗样式 */
-    .cart-modal {
+   .cart-modal {
       position: fixed;
       top: 0;
       right: 0;
@@ -262,10 +254,10 @@
       display: flex;
       flex-direction: column;
     }
-    .cart-modal.show {
+   .cart-modal.show {
       transform: translateX(0);
     }
-    .cart-modal-title {
+   .cart-modal-title {
       font-size: 20px;
       font-weight: bold;
       margin-bottom: 20px;
@@ -273,7 +265,7 @@
       border-bottom: 1px solid var(--purple-color);
       color: var(--text-color);
     }
-    .cart-empty {
+   .cart-empty {
       text-align: center;
       color: var(--light-text);
       margin-top: 50px;
@@ -282,14 +274,14 @@
       align-items: center;
       justify-content: center;
     }
-    .cart-item {
+   .cart-item {
       display: flex;
       align-items: center;
       gap: 15px;
       padding: 10px 0;
       border-bottom: 1px solid var(--border-color);
     }
-    .cart-item-img {
+   .cart-item-img {
       width: 60px;
       height: 60px;
       object-fit: contain;
@@ -297,28 +289,28 @@
       border: 1px solid var(--pink-color);
       padding: 5px;
     }
-    .cart-item-info {
+   .cart-item-info {
       flex: 1;
     }
-    .cart-item-name {
+   .cart-item-name {
       font-size: 14px;
       color: var(--text-color);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
-    .cart-item-price {
+   .cart-item-price {
       font-size: 14px;
       color: var(--dark-pink);
       margin-top: 5px;
     }
-    .cart-item-count {
+   .cart-item-count {
       display: flex;
       align-items: center;
       gap: 8px;
       margin-top: 8px;
     }
-    .count-btn {
+   .count-btn {
       width: 20px;
       height: 20px;
       line-height: 20px;
@@ -329,16 +321,16 @@
       color: var(--text-color);
       transition: all 0.3s;
     }
-    .count-btn:hover:not(:disabled) {
+   .count-btn:hover:not(:disabled) {
       background: var(--purple-color);
       color: #fff;
     }
-    .count-btn:disabled {
+   .count-btn:disabled {
       background: var(--border-color);
       color: var(--light-text);
       cursor: not-allowed;
     }
-    .cart-close {
+   .cart-close {
       position: absolute;
       top: 20px;
       right: 20px;
@@ -346,30 +338,30 @@
       color: var(--light-text);
       transition: color 0.3s;
     }
-    .cart-close:hover {
+   .cart-close:hover {
       color: var(--dark-pink);
     }
     /* 购物车底部（总价+结算按钮） */
-    .cart-footer {
+   .cart-footer {
       padding: 15px 0;
       border-top: 1px solid var(--purple-color);
       margin-top: 20px;
       margin-bottom: 20px;
     }
-    .cart-total {
+   .cart-total {
       display: flex;
       justify-content: space-between;
       font-size: 16px;
       margin-bottom: 15px;
       color: var(--text-color);
     }
-    .total-price {
+   .total-price {
       color: var(--dark-pink);
       font-weight: bold;
       font-size: 18px;
       text-shadow: 1px 1px 2px rgba(230, 57, 70, 0.2);
     }
-    .checkout-btn {
+   .checkout-btn {
       width: 100%;
       padding: 12px 0;
       background: linear-gradient(90deg, var(--dark-pink), var(--dark-purple));
@@ -380,24 +372,23 @@
       transition: opacity 0.3s;
       box-shadow: 0 3px 8px rgba(147, 112, 219, 0.2);
     }
-    .checkout-btn:hover:not(:disabled) {
+   .checkout-btn:hover:not(:disabled) {
       opacity: 0.9;
       box-shadow: 0 3px 12px rgba(147, 112, 219, 0.3);
     }
-    .checkout-btn:disabled {
+   .checkout-btn:disabled {
       background: var(--border-color);
       color: var(--light-text);
       cursor: not-allowed;
       box-shadow: none;
     }
-
     /* 商品区域样式 */
-    .container {
+   .container {
       width: 1200px;
       margin: 0 auto;
       padding: 0 20px;
     }
-    .section-title {
+   .section-title {
       font-size: 26px;
       font-weight: bold;
       margin: 0 0 25px;
@@ -406,27 +397,27 @@
       padding-left: 15px;
       text-shadow: 1px 1px 2px rgba(232, 207, 255, 0.3);
     }
-    /* 分类筛选样式（完善交互） */
-    .category-filter {
+    /* 分类筛选样式（完善交互）- 新增专属系列分类 */
+   .category-filter {
       margin-bottom: 25px;
       padding: 15px;
       background: linear-gradient(135deg, rgba(255, 204, 213, 0.2), rgba(232, 207, 255, 0.2));
       border-radius: 8px;
       border: 1px solid var(--pink-color);
     }
-    .filter-title {
+   .filter-title {
       font-size: 16px;
       color: var(--text-color);
       margin-bottom: 10px;
       font-weight: 600;
       color: var(--dark-purple);
     }
-    .category-list {
+   .category-list {
       display: flex;
       gap: 15px;
       flex-wrap: wrap;
     }
-    .category-item {
+   .category-item {
       padding: 6px 16px;
       background: var(--card-bg);
       border-radius: 20px;
@@ -435,30 +426,29 @@
       transition: all 0.3s;
       border: 1px solid var(--purple-color);
     }
-    .category-item:hover {
+   .category-item:hover {
       color: var(--dark-purple);
       border-color: var(--dark-purple);
       background: rgba(232, 207, 255, 0.1);
     }
-    .category-item.active {
+   .category-item.active {
       background: var(--dark-purple);
       color: #fff;
       border-color: var(--dark-purple);
     }
-    .no-product {
+   .no-product {
       text-align: center;
       color: var(--light-text);
       padding: 50px 0;
       font-size: 16px;
     }
-
-    .product-list {
+   .product-list {
       display: flex;
       flex-wrap: wrap;
       gap: 30px;
       margin-bottom: 60px;
     }
-    .product-card {
+   .product-card {
       width: 260px;
       border: 1px solid var(--purple-color);
       padding: 20px;
@@ -468,7 +458,7 @@
       transition: all 0.3s;
       background: var(--card-bg);
     }
-    .product-img {
+   .product-img {
       width: 100%;
       height: 200px;
       margin-bottom: 15px;
@@ -477,12 +467,12 @@
       border: 1px solid var(--pink-color);
       overflow: hidden;
     }
-    .product-img img {
+   .product-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
-    .product-title {
+   .product-title {
       font-size: 18px;
       margin: 8px 0;
       color: var(--text-color);
@@ -490,14 +480,14 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
-    .product-price {
+   .product-price {
       font-size: 20px;
       color: var(--dark-pink);
       margin: 10px 0;
       font-weight: 600;
       text-shadow: 1px 1px 2px rgba(230, 57, 70, 0.1);
     }
-    .product-category {
+   .product-category {
       font-size: 12px;
       color: var(--light-text);
       display: inline-block;
@@ -507,7 +497,7 @@
       margin-bottom: 8px;
       color: var(--dark-purple);
     }
-    .add-cart-btn {
+   .add-cart-btn {
       padding: 10px 24px;
       background: linear-gradient(90deg, var(--pink-color), var(--purple-color));
       color: var(--text-color);
@@ -519,26 +509,25 @@
       font-weight: 500;
       box-shadow: 0 2px 5px rgba(232, 207, 255, 0.2);
     }
-    .add-cart-btn.active {
+   .add-cart-btn.active {
       background: #4CAF50;
       color: #fff;
       cursor: default;
     }
-    .product-card:hover {
+   .product-card:hover {
       transform: translateY(-5px);
       box-shadow: 0 6px 15px rgba(232, 207, 255, 0.2);
       border-color: var(--dark-purple);
     }
-    .product-card:hover .product-img {
+   .product-card:hover .product-img {
       transform: scale(1.05);
     }
-    .product-card:hover .add-cart-btn:not(.active) {
+   .product-card:hover .add-cart-btn:not(.active) {
       background: linear-gradient(90deg, var(--dark-pink), var(--dark-purple));
       color: #fff;
     }
-
     /* 提示框样式 */
-    .toast {
+   .toast {
       position: fixed;
       top: 60px;
       right: 20px;
@@ -551,23 +540,22 @@
       z-index: 999;
       box-shadow: 0 3px 8px rgba(147, 112, 219, 0.3);
     }
-    .toast.show {
+   .toast.show {
       opacity: 1;
     }
-
     /* 客户服务模块样式 */
-    .service-section {
+   .service-section {
       width: 1200px;
       margin: 60px auto;
       padding: 0 20px;
     }
-    .service-container {
+   .service-container {
       display: flex;
       flex-wrap: wrap;
       gap: 30px;
       margin-top: 30px;
     }
-    .service-card {
+   .service-card {
       flex: 1;
       min-width: 260px;
       padding: 25px;
@@ -577,12 +565,12 @@
       box-shadow: 0 2px 8px rgba(232, 207, 255, 0.1);
       transition: all 0.3s;
     }
-    .service-card:hover {
+   .service-card:hover {
       transform: translateY(-3px);
       box-shadow: 0 6px 15px rgba(232, 207, 255, 0.2);
       border-color: var(--dark-purple);
     }
-    .service-icon {
+   .service-icon {
       font-size: 24px;
       color: var(--dark-purple);
       margin-bottom: 15px;
@@ -593,20 +581,20 @@
       border-radius: 50%;
       background: rgba(232, 207, 255, 0.2);
     }
-    .service-title {
+   .service-title {
       font-size: 18px;
       color: var(--text-color);
       margin-bottom: 12px;
       font-weight: 600;
       color: var(--dark-purple);
     }
-    .service-desc {
+   .service-desc {
       font-size: 14px;
       color: var(--light-text);
       line-height: 1.6;
       margin-bottom: 15px;
     }
-    .service-link {
+   .service-link {
       display: inline-block;
       color: var(--dark-purple);
       text-decoration: none;
@@ -616,19 +604,18 @@
       padding: 3px 8px;
       border-radius: 4px;
     }
-    .service-link:hover {
+   .service-link:hover {
       color: #fff;
       background: var(--dark-purple);
       text-decoration: none;
     }
-
     /* 支付系统模块样式 */
-    .payment-section {
+   .payment-section {
       width: 1200px;
       margin: 60px auto;
       padding: 0 20px;
     }
-    .payment-container {
+   .payment-container {
       background: var(--card-bg);
       border-radius: 10px;
       border: 1px solid var(--purple-color);
@@ -636,19 +623,19 @@
       padding: 30px;
       margin-top: 30px;
     }
-    .payment-title {
+   .payment-title {
       font-size: 18px;
       color: var(--text-color);
       margin-bottom: 20px;
       font-weight: 600;
       color: var(--dark-purple);
     }
-    .payment-methods {
+   .payment-methods {
       display: flex;
       flex-wrap: wrap;
       gap: 20px;
     }
-    .payment-method {
+   .payment-method {
       display: flex;
       align-items: center;
       gap: 10px;
@@ -659,12 +646,12 @@
       width: calc(50% - 10px);
       transition: all 0.3s;
     }
-    .payment-method:hover {
+   .payment-method:hover {
       border-color: var(--dark-purple);
       background: rgba(232, 207, 255, 0.2);
       transform: translateX(5px);
     }
-    .payment-icon {
+   .payment-icon {
       font-size: 24px;
       color: var(--dark-purple);
       width: 40px;
@@ -675,26 +662,25 @@
       background: #fff;
       box-shadow: 0 2px 5px rgba(232, 207, 255, 0.3);
     }
-    .payment-name {
+   .payment-name {
       font-size: 16px;
       color: var(--text-color);
       font-weight: 500;
     }
-    .payment-desc {
+   .payment-desc {
       font-size: 12px;
       color: var(--light-text);
       margin-top: 2px;
     }
-
     /* 底部版权样式 */
-    .site-footer {
+   .site-footer {
       width: 100%;
       background: linear-gradient(135deg, var(--purple-color), var(--pink-color));
       color: #fff;
       padding: 40px 0 20px;
       margin-top: 50px;
     }
-    .footer-container {
+   .footer-container {
       width: 1200px;
       margin: 0 auto;
       display: flex;
@@ -703,17 +689,17 @@
       gap: 30px;
       margin-bottom: 30px;
     }
-    .footer-col {
+   .footer-col {
       width: 25%;
     }
-    .footer-col-title {
+   .footer-col-title {
       font-size: 18px;
       margin-bottom: 20px;
       position: relative;
       padding-bottom: 10px;
       text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
     }
-    .footer-col-title::after {
+   .footer-col-title::after {
       content: '';
       position: absolute;
       bottom: 0;
@@ -722,7 +708,7 @@
       height: 2px;
       background: #fff;
     }
-    .footer-link {
+   .footer-link {
       display: block;
       color: rgba(255, 255, 255, 0.8);
       text-decoration: none;
@@ -731,11 +717,11 @@
       transition: all 0.3s;
       position: relative;
     }
-    .footer-link:hover {
+   .footer-link:hover {
       color: #fff;
       padding-left: 5px;
     }
-    .footer-link::after {
+   .footer-link::after {
       content: attr(title);
       position: absolute;
       bottom: 100%;
@@ -751,12 +737,12 @@
       transition: all 0.3s;
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     }
-    .footer-link:hover::after {
+   .footer-link:hover::after {
       opacity: 1;
       visibility: visible;
       bottom: calc(100% + 5px);
     }
-    .copyright {
+   .copyright {
       text-align: center;
       font-size: 12px;
       color: rgba(255, 255, 255, 0.6);
@@ -765,10 +751,10 @@
       transition: color 0.3s;
       position: relative;
     }
-    .copyright:hover {
+   .copyright:hover {
       color: #fff;
     }
-    .copyright::after {
+   .copyright::after {
       content: '时序品牌版权所有，侵权必究';
       position: absolute;
       bottom: -30px;
@@ -785,17 +771,15 @@
       transition: all 0.3s;
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     }
-    .copyright:hover::after {
+   .copyright:hover::after {
       opacity: 1;
       visibility: visible;
       bottom: -35px;
     }
   </style>
-  <!-- 引入图标库 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  <!-- 网站头部（导航栏） -->
   <header class="site-header">
     <nav class="nav-bar">
       <a href="#" class="nav-logo">时序</a>
@@ -806,13 +790,11 @@
         <li class="nav-item"><a href="#" class="nav-link">客户服务</a></li>
         <li class="nav-item"><a href="#" class="nav-link">关于我们</a></li>
       </ul>
-      <!-- 搜索框 -->
       <div class="search-box">
         <input type="text" class="search-input" placeholder="搜索商品...">
         <button class="search-btn"><i class="fas fa-search"></i></button>
       </div>
     </nav>
-    <!-- 网站标题+副标题 -->
     <div class="title-section">
       <div class="site-title-wrap">
         <h1 class="site-title">时序</h1>
@@ -820,27 +802,20 @@
       </div>
     </div>
   </header>
-
-  <!-- 用户信息 -->
   <div class="user-info">
     <div class="user-avatar"></div>
     <span>樱花小筑</span>
   </div>
-
-  <!-- 购物车图标+数量统计 -->
   <div class="cart-icon" onclick="toggleCartModal()">
     <i class="fas fa-shopping-cart"></i>
     <span class="cart-count" id="cartCount">0</span>
   </div>
-
-  <!-- 购物车弹窗 -->
   <div class="cart-modal" id="cartModal">
     <span class="cart-close" onclick="toggleCartModal()"><i class="fas fa-times"></i></span>
     <h3 class="cart-modal-title">我的购物车</h3>
     <div id="cartList">
       <div class="cart-empty">购物车是空的~ 快去挑选商品吧</div>
     </div>
-    <!-- 购物车底部（总价+结算按钮） -->
     <div class="cart-footer">
       <div class="cart-total">
         <span>总计：</span>
@@ -849,147 +824,104 @@
       <button class="checkout-btn" id="checkoutBtn" disabled>去结算</button>
     </div>
   </div>
-
-  <!-- 提示框 -->
   <div class="toast" id="toast"></div>
-
-  <!-- 商品展示区域 -->
   <div class="container">
     <h2 class="section-title">热门商品</h2>
-    <!-- 分类筛选栏 -->
     <div class="category-filter">
       <div class="filter-title">商品分类</div>
       <div class="category-list">
         <div class="category-item active" data-category="all">全部商品</div>
         <div class="category-item" data-category="cherry">樱花系列</div>
+        <div class="category-item" data-category="exclusive">专属系列</div>
         <div class="category-item" data-category="lotus">莲花系列</div>
         <div class="category-item" data-category="wind">清风系列</div>
-        <div class="category-item" data-category="print">印花系列</div>
       </div>
     </div>
-    <!-- 商品列表 -->
     <div class="product-list" id="productList">
-      <!-- 樱花系列 -->
       <div class="product-card" data-category="cherry">
         <div class="product-category">樱花系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/116/260/200" alt="樱时手链">
+          <img src="assets/images/yingshi.jpg" alt="樱时手链">
         </div>
         <h3 class="product-title">樱时</h3>
         <p class="product-price">¥128</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '樱时', 'https://picsum.photos/id/116/60/60', 128, 'cherry')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '樱时', 'assets/images/yingshi.jpg', 128)">加入购物车</button>
       </div>
-      <div class="product-card" data-category="cherry">
-        <div class="product-category">樱花系列</div>
+      <div class="product-card" data-category="exclusive">
+        <div class="product-category">专属系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/155/260/200" alt="扶光景瑞项链">
+          <img src="assets/images/fuguangjingrui.jpg" alt="扶光景瑞项链">
         </div>
         <h3 class="product-title">扶光景瑞</h3>
         <p class="product-price">¥198</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '扶光景瑞', 'https://picsum.photos/id/155/60/60', 198, 'cherry')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '扶光景瑞', 'assets/images/fuguangjingrui.jpg', 198)">加入购物车</button>
       </div>
       <div class="product-card" data-category="cherry">
         <div class="product-category">樱花系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/169/260/200" alt="落樱缤纷耳坠">
+          <img src="assets/images/luoyingbinfen.png" alt="落樱缤纷耳坠">
         </div>
         <h3 class="product-title">落樱缤纷</h3>
         <p class="product-price">¥158</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '落樱缤纷', 'https://picsum.photos/id/169/60/60', 158, 'cherry')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '落樱缤纷', 'assets/images/luoyingbinfen.png', 158)">加入购物车</button>
       </div>
-
-      <!-- 莲花系列 -->
       <div class="product-card" data-category="lotus">
         <div class="product-category">莲花系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/133/260/200" alt="好运莲莲手链">
+          <img src="assets/images/haoyunlianlian.jpg" alt="好运莲莲手链">
         </div>
         <h3 class="product-title">好运莲莲</h3>
         <p class="product-price">¥98</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '好运莲莲', 'https://picsum.photos/id/133/60/60', 98, 'lotus')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '好运莲莲', 'assets/images/haoyunlianlian.jpg', 98)">加入购物车</button>
       </div>
       <div class="product-card" data-category="lotus">
         <div class="product-category">莲花系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/149/260/200" alt="清莲雅韵项链">
+          <img src="assets/images/qinglianyayun.jpg" alt="清莲雅韵项链">
         </div>
         <h3 class="product-title">清莲雅韵</h3>
         <p class="product-price">¥168</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '清莲雅韵', 'https://picsum.photos/id/149/60/60', 168, 'lotus')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '清莲雅韵', 'assets/images/qinglianyayun.jpg', 168)">加入购物车</button>
       </div>
       <div class="product-card" data-category="lotus">
         <div class="product-category">莲花系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/175/260/200" alt="莲心禅意挂件">
+          <img src="assets/images/lianxinchanyi.jpg" alt="莲心禅意挂件">
         </div>
         <h3 class="product-title">莲心禅意</h3>
         <p class="product-price">¥138</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '莲心禅意', 'https://picsum.photos/id/175/60/60', 138, 'lotus')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '莲心禅意', 'assets/images/lianxinchanyi.jpg', 138)">加入购物车</button>
       </div>
-
-      <!-- 清风系列 -->
       <div class="product-card" data-category="wind">
         <div class="product-category">清风系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/142/260/200" alt="观岚颂手链">
+          <img src="assets/images/guanlansong.jpg" alt="观岚颂手链">
         </div>
         <h3 class="product-title">观岚颂</h3>
         <p class="product-price">¥208</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '观岚颂', 'https://picsum.photos/id/142/60/60', 208, 'wind')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '观岚颂', 'assets/images/guanlansong.jpg', 208)">加入购物车</button>
       </div>
       <div class="product-card" data-category="wind">
         <div class="product-category">清风系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/188/260/200" alt="风吟月语项链">
+          <img src="assets/images/fengyinyueyu.jpg" alt="风吟月语项链">
         </div>
         <h3 class="product-title">风吟月语</h3>
         <p class="product-price">¥228</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '风吟月语', 'https://picsum.photos/id/188/60/60', 228, 'wind')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '风吟月语', 'assets/images/fengyinyueyu.jpg', 228)">加入购物车</button>
       </div>
       <div class="product-card" data-category="wind">
         <div class="product-category">清风系列</div>
         <div class="product-img">
-          <img src="https://picsum.photos/id/199/260/200" alt="云舒风缓挂件">
+          <img src="assets/images/yunshufenghuan.jpg" alt="云舒风缓挂件">
         </div>
         <h3 class="product-title">云舒风缓</h3>
         <p class="product-price">¥188</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '云舒风缓', 'https://picsum.photos/id/199/60/60', 188, 'wind')">加入购物车</button>
-      </div>
-
-      <!-- 印花系列（新增） -->
-      <div class="product-card" data-category="print">
-        <div class="product-category">印花系列</div>
-        <div class="product-img">
-          <img src="https://picsum.photos/id/201/260/200" alt="繁花似锦手链">
-        </div>
-        <h3 class="product-title">繁花似锦</h3>
-        <p class="product-price">¥148</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '繁花似锦', 'https://picsum.photos/id/201/60/60', 148, 'print')">加入购物车</button>
-      </div>
-      <div class="product-card" data-category="print">
-        <div class="product-category">印花系列</div>
-        <div class="product-img">
-          <img src="https://picsum.photos/id/205/260/200" alt="墨染芳华项链">
-        </div>
-        <h3 class="product-title">墨染芳华</h3>
-        <p class="product-price">¥178</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '墨染芳华', 'https://picsum.photos/id/205/60/60', 178, 'print')">加入购物车</button>
-      </div>
-      <div class="product-card" data-category="print">
-        <div class="product-category">印花系列</div>
-        <div class="product-img">
-          <img src="https://picsum.photos/id/210/260/200" alt="锦色流年挂件">
-        </div>
-        <h3 class="product-title">锦色流年</h3>
-        <p class="product-price">¥168</p>
-        <button class="add-cart-btn" onclick="addToCart(this, '锦色流年', 'https://picsum.photos/id/210/60/60', 168, 'print')">加入购物车</button>
+        <button class="add-cart-btn" onclick="addToCart(this, '云舒风缓', 'assets/images/yunshufenghuan.jpg', 188)">加入购物车</button>
       </div>
     </div>
-    <!-- 无商品提示 -->
     <div class="no-product" id="noProduct" style="display: none;">暂无对应商品~</div>
   </div>
-
-  <!-- 客户服务模块 -->
   <div class="service-section">
     <h2 class="section-title">客户服务</h2>
     <div class="service-container">
@@ -997,30 +929,28 @@
         <div class="service-icon"><i class="fas fa-truck"></i></div>
         <h3 class="service-title">配送信息</h3>
         <p class="service-desc">全国大部分地区支持顺丰、中通配送，下单后48小时内发货，偏远地区72小时内发货。普通地区3-5天送达，偏远地区5-7天送达，可实时查询物流轨迹。</p>
-        <a href="#" class="service-link">查看详细配送规则 <i class="fas fa-angle-right"></i></a>
+        <a href="delivery.html" target="_blank" class="service-link">查看详细配送规则 <i class="fas fa-angle-right"></i></a>
       </div>
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-exchange-alt"></i></div>
         <h3 class="service-title">退换货政策</h3>
         <p class="service-desc">自收到商品起7天无理由退换，15天质量问题免费退换。商品需保持未使用、包装完整状态，质量问题由商家承担运费，无理由退换由用户承担寄回运费。</p>
-        <a href="#" class="service-link">查看详细退换规则 <i class="fas fa-angle-right"></i></a>
+        <a href="return.html" target="_blank" class="service-link">查看详细退换规则 <i class="fas fa-angle-right"></i></a>
       </div>
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-headset"></i></div>
         <h3 class="service-title">联系客服</h3>
         <p class="service-desc">在线客服工作时间：9:00-22:00，可即时咨询订单、商品、售后问题。客服热线：400-123-4567，工作时间同在线客服；紧急问题可发送邮件至service@shixu.com。</p>
-        <a href="#" class="service-link">联系在线客服 <i class="fas fa-angle-right"></i></a>
+        <a href="contact.html" target="_blank" class="service-link">联系在线客服 <i class="fas fa-angle-right"></i></a>
       </div>
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-question-circle"></i></div>
         <h3 class="service-title">帮助中心</h3>
         <p class="service-desc">包含订单查询、支付问题、商品养护、会员权益等常见问题解答，覆盖购物全流程疑问。如需进一步帮助，可跳转联系客服或查看相关教程。</p>
-        <a href="#" class="service-link">进入帮助中心 <i class="fas fa-angle-right"></i></a>
+        <a href="help.html" target="_blank" class="service-link">进入帮助中心 <i class="fas fa-angle-right"></i></a>
       </div>
     </div>
   </div>
-
-  <!-- 支付系统模块 -->
   <div class="payment-section">
     <h2 class="section-title">支付方式</h2>
     <div class="payment-container">
@@ -1057,8 +987,6 @@
       </div>
     </div>
   </div>
-
-  <!-- 网站底部 -->
   <footer class="site-footer">
     <div class="footer-container">
       <div class="footer-col">
@@ -1072,15 +1000,15 @@
         <h4 class="footer-col-title">购物指南</h4>
         <a href="#" class="footer-link" title="时序会员权益说明">会员政策</a>
         <a href="#" class="footer-link" title="支持的支付方式">支付方式</a>
-        <a href="#" class="footer-link" title="配送范围及时效">配送说明</a>
-        <a href="#" class="footer-link" title="退换货规则详情">退换政策</a>
+        <a href="delivery.html" target="_blank" class="footer-link" title="配送范围及时效">配送说明</a>
+        <a href="return.html" target="_blank" class="footer-link" title="退换货规则详情">退换政策</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-col-title">客户服务</h4>
-        <a href="#" class="footer-link" title="常见问题解答">常见问题</a>
-        <a href="#" class="footer-link" title="售后保障服务">售后保障</a>
+        <a href="help.html" target="_blank" class="footer-link" title="常见问题解答">常见问题</a>
+        <a href="aftersales.html" target="_blank" class="footer-link" title="售后保障服务">售后保障</a>
         <a href="#" class="footer-link" title="隐私政策说明">隐私政策</a>
-        <a href="#" class="footer-link" title="投诉建议渠道">投诉建议</a>
+        <a href="suggestion.html" target="_blank" class="footer-link" title="投诉建议渠道">投诉建议</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-col-title">关注我们</h4>
@@ -1102,8 +1030,172 @@
       © 2025 时序 All Rights Reserved. 京ICP备12345678号-1 京公网安备11010502030123号
     </div>
   </footer>
-
   <script>
     let cartNum = 0; // 购物车总数量
-    let cartItems = []; // 购物车商品列表（含名称、图片、单价、数量、分类）
-    const cartCountEl = document.getElementById('cart
+    let cartItems = []; // 购物车商品列表（含名称、图片、单价、数量）
+    const cartCountEl = document.getElementById('cartCount');
+    const cartListEl = document.getElementById('cartList');
+    const cartModalEl = document.getElementById('cartModal');
+    const totalPriceEl = document.getElementById('totalPrice');
+    const checkoutBtn = document.getElementById('checkoutBtn');
+    const categoryItems = document.querySelectorAll('.category-item');
+    const productListEl = document.getElementById('productList');
+    const noProductEl = document.getElementById('noProduct');
+    const searchInput = document.querySelector('.search-input');
+    const searchBtn = document.querySelector('.search-btn');
+    const toastEl = document.getElementById('toast');
+    // 1. 初始化分类筛选功能（支持新增的专属系列）
+    categoryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        // 切换分类激活状态
+        categoryItems.forEach(btn => btn.classList.remove('active'));
+        item.classList.add('active');
+        // 筛选对应分类商品
+        const targetCategory = item.getAttribute('data-category');
+        filterProductsByCategory(targetCategory);
+      });
+    });
+    // 分类筛选核心函数
+    function filterProductsByCategory(category) {
+      const allProducts = document.querySelectorAll('.product-card');
+      let hasProduct = false;
+      // 遍历商品，显示目标分类，隐藏其他
+      allProducts.forEach(product => {
+        const productCategory = product.getAttribute('data-category');
+        if (category === 'all' || productCategory === category) {
+          product.style.display = 'block';
+          hasProduct = true;
+        } else {
+          product.style.display = 'none';
+        }
+      });
+      // 无商品时显示提示
+      noProductEl.style.display = hasProduct ? 'none' : 'block';
+    }
+    // 2. 商品搜索功能
+    function handleSearch() {
+      const keyword = searchInput.value.trim().toLowerCase();
+      const allProducts = document.querySelectorAll('.product-card');
+      let hasResult = false;
+      // 按商品名称/分类搜索
+      allProducts.forEach(product => {
+        const productName = product.querySelector('.product-title').innerText.toLowerCase();
+        const productCategory = product.querySelector('.product-category').innerText.toLowerCase();
+        if (productName.includes(keyword) || productCategory.includes(keyword)) {
+          product.style.display = 'block';
+          hasResult = true;
+        } else {
+          product.style.display = 'none';
+        }
+      });
+      // 重置分类选中状态，显示搜索提示
+      categoryItems.forEach(btn => btn.classList.remove('active'));
+      noProductEl.style.display = hasResult ? 'none' : 'block';
+    }
+    // 绑定搜索事件
+    searchBtn.addEventListener('click', handleSearch);
+    searchInput.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') handleSearch();
+    });
+    // 3. 购物车弹窗切换
+    function toggleCartModal() {
+      cartModalEl.classList.toggle('show');
+    }
+    // 4. 加入购物车功能（完善商品去重和数量更新）
+    function addToCart(btn, name, img, price) {
+      // 检查商品是否已在购物车
+      const existingItemIndex = cartItems.findIndex(item => item.name === name);
+      
+      if (existingItemIndex > -1) {
+        // 商品已存在，增加数量
+        cartItems[existingItemIndex].quantity += 1;
+      } else {
+        // 新增商品
+        cartItems.push({
+          name,
+          img,
+          price,
+          quantity: 1
+        });
+      }
+      // 更新购物车数量和列表
+      cartNum = cartItems.reduce((total, item) => total + item.quantity, 0);
+      cartCountEl.innerText = cartNum;
+      renderCartList();
+      updateTotalPrice();
+      // 更新按钮状态和提示
+      btn.classList.add('active');
+      btn.innerText = '已加入购物车';
+      showToast(`"${name}" 已加入购物车`);
+      // 3秒后重置按钮状态
+      setTimeout(() => {
+        btn.classList.remove('active');
+        btn.innerText = '加入购物车';
+      }, 3000);
+    }
+    // 5. 渲染购物车列表
+    function renderCartList() {
+      if (cartItems.length === 0) {
+        cartListEl.innerHTML = '<div class="cart-empty">购物车是空的~ 快去挑选商品吧</div>';
+        checkoutBtn.disabled = true;
+        return;
+      }
+      // 生成购物车商品列表HTML
+      let cartHtml = '';
+      cartItems.forEach((item, index) => {
+        cartHtml += `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${item.name}" class="cart-item-img">
+            <div class="cart-item-info">
+              <div class="cart-item-name">${item.name}</div>
+              <div class="cart-item-price">¥${item.price.toFixed(2)}</div>
+              <div class="cart-item-count">
+                <button class="count-btn" onclick="changeQuantity(${index}, -1)" ${item.quantity <= 1 ? 'disabled' : ''}>-</button>
+                <span>${item.quantity}</span>
+                <button class="count-btn" onclick="changeQuantity(${index}, 1)">+</button>
+              </div>
+            </div>
+            <button class="count-btn" style="color: var(--dark-pink); border-color: var(--dark-pink);" onclick="removeCartItem(${index})">
+              <i class="fas fa-trash"></i>
+            </button>
+          </div>
+        `;
+      });
+      cartListEl.innerHTML = cartHtml;
+      checkoutBtn.disabled = false;
+    }
+    // 6. 调整购物车商品数量
+    function changeQuantity(index, change) {
+      const newQuantity = cartItems[index].quantity + change;
+      if (newQuantity < 1) return;
+      cartItems[index].quantity = newQuantity;
+      cartNum = cartItems.reduce((total, item) => total + item.quantity, 0);
+      cartCountEl.innerText = cartNum;
+      renderCartList();
+      updateTotalPrice();
+    }
+    // 7. 删除购物车商品
+    function removeCartItem(index) {
+      const removedItem = cartItems.splice(index, 1)[0];
+      cartNum = cartItems.reduce((total, item) => total + item.quantity, 0);
+      cartCountEl.innerText = cartNum;
+      renderCartList();
+      updateTotalPrice();
+      showToast(`已移除 "${removedItem.name}"`);
+    }
+    // 8. 更新购物车总价（新增核心功能）
+    function updateTotalPrice() {
+      const total = cartItems.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      totalPriceEl.innerText = `¥${total.toFixed(2)}`;
+    }
+    // 9. 显示提示框
+    function showToast(message) {
+      toastEl.innerText = message;
+      toastEl.classList.add('show');
+      setTimeout(() => {
+        toastEl.classList.remove('show');
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
